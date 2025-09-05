@@ -1,0 +1,4 @@
+MemberID,Name,PasswordHash,Email,JoinDate
+1001,Prateek,$2b$12$vloeT8uoz.VS0N6HF3PTiufz3bdJt58mjsgVaBjry8vbtKYyCtNnO,prateeks@gmail.com,2025-09-04
+1002,James,$2b$12$cxhAYmn2VApOTWXaEYZxVeE8kjZIjDTihB3KsY9/lm3bKW7G3wmya,james@gmail.com,2025-09-05
+1004,james,$2b$12$SjFJKZ.ZiU3o2i8V8HORk.WDIdxVyzdtAvythG3L8t.Sxe5SIoi5y,james@gmail.com,2025-09-05
